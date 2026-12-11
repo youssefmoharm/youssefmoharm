@@ -2,25 +2,25 @@
   <title id="ct">Examly</title>
   <desc id="cd">AI-powered exam platform for teachers. Its Telegram bot turns a PDF of MCQs into a ready, schedulable exam. Tech: Next.js, Supabase, Gemini, Telegram Bot, Vercel.</desc>
   <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
     <style>
-      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF7}
-      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8A9BBE}
-      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#E6EDF7}
-      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#A78BFA;letter-spacing:1.5px}
+      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F8FAFC}
+      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94A3B8}
+      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#F8FAFC}
+      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#3B82F6;letter-spacing:1.5px}
       .dot{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
     </style>
   </defs>
   <clipPath id="clip"><rect width="560" height="250" rx="18"/></clipPath>
   <g clip-path="url(#clip)">
-    <rect width="560" height="250" fill="#0F1629"/>
+    <rect width="560" height="250" fill="#111B2E"/>
     <rect width="560" height="4" fill="url(#g)"/>
   </g>
-  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1E2A4A"/>
+  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1F2C45"/>
   <text x="32" y="62" class="h">Examly</text>
-  <rect x="458" y="40" width="70" height="26" rx="13" fill="#A78BFA" fill-opacity="0.12" stroke="#A78BFA" stroke-opacity="0.5"/>
-  <circle cx="473" cy="53" r="4" fill="#A78BFA" class="dot"/>
+  <rect x="458" y="40" width="70" height="26" rx="13" fill="#3B82F6" fill-opacity="0.12" stroke="#3B82F6" stroke-opacity="0.5"/>
+  <circle cx="473" cy="53" r="4" fill="#3B82F6" class="dot"/>
   <text x="483" y="57.5" class="s">TEAM</text>
   <text x="32" y="112" class="b">AI-powered exam platform for teachers. Its</text><text x="32" y="138" class="b">Telegram bot turns a PDF of MCQs into a ready,</text><text x="32" y="164" class="b">schedulable exam.</text>
-  <rect x="32" y="200" width="81" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="73" y="219" text-anchor="middle" class="t">Next.js</text><rect x="121" y="200" width="90" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="166" y="219" text-anchor="middle" class="t">Supabase</text><rect x="219" y="200" width="73" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="256" y="219" text-anchor="middle" class="t">Gemini</text><rect x="300" y="200" width="122" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="361" y="219" text-anchor="middle" class="t">Telegram Bot</text><rect x="431" y="200" width="73" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="467" y="219" text-anchor="middle" class="t">Vercel</text>
+  <rect x="32" y="200" width="81" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="73" y="219" text-anchor="middle" class="t">Next.js</text><rect x="121" y="200" width="90" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="166" y="219" text-anchor="middle" class="t">Supabase</text><rect x="219" y="200" width="73" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="256" y="219" text-anchor="middle" class="t">Gemini</text><rect x="300" y="200" width="122" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="361" y="219" text-anchor="middle" class="t">Telegram Bot</text><rect x="431" y="200" width="73" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="467" y="219" text-anchor="middle" class="t">Vercel</text>
 </svg>
