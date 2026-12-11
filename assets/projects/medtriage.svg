@@ -2,25 +2,25 @@
   <title id="ct">MedTriage Expert System</title>
   <desc id="cd">Clinical decision support with a forward-chaining inference engine, MYCIN-style confidence factors and WHY / HOW explanations. Tech: Python, Flask, Expert Systems, Docker.</desc>
   <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
     <style>
-      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF7}
-      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8A9BBE}
-      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#E6EDF7}
-      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#38BDF8;letter-spacing:1.5px}
+      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F8FAFC}
+      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94A3B8}
+      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#F8FAFC}
+      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#22D3EE;letter-spacing:1.5px}
       .dot{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
     </style>
   </defs>
   <clipPath id="clip"><rect width="560" height="250" rx="18"/></clipPath>
   <g clip-path="url(#clip)">
-    <rect width="560" height="250" fill="#0F1629"/>
+    <rect width="560" height="250" fill="#111B2E"/>
     <rect width="560" height="4" fill="url(#g)"/>
   </g>
-  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1E2A4A"/>
+  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1F2C45"/>
   <text x="32" y="62" class="h">MedTriage Expert System</text>
-  <rect x="395" y="40" width="133" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/>
-  <circle cx="410" cy="53" r="4" fill="#38BDF8" class="dot"/>
+  <rect x="395" y="40" width="133" height="26" rx="13" fill="#22D3EE" fill-opacity="0.12" stroke="#22D3EE" stroke-opacity="0.5"/>
+  <circle cx="410" cy="53" r="4" fill="#22D3EE" class="dot"/>
   <text x="420" y="57.5" class="s">OPEN SOURCE</text>
   <text x="32" y="112" class="b">Clinical decision support with a forward-chaining</text><text x="32" y="138" class="b">inference engine, MYCIN-style confidence factors</text><text x="32" y="164" class="b">and WHY / HOW explanations.</text>
-  <rect x="32" y="200" width="73" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="69" y="219" text-anchor="middle" class="t">Python</text><rect x="113" y="200" width="65" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="146" y="219" text-anchor="middle" class="t">Flask</text><rect x="186" y="200" width="139" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="256" y="219" text-anchor="middle" class="t">Expert Systems</text><rect x="333" y="200" width="73" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="370" y="219" text-anchor="middle" class="t">Docker</text>
+  <rect x="32" y="200" width="73" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="69" y="219" text-anchor="middle" class="t">Python</text><rect x="113" y="200" width="65" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="146" y="219" text-anchor="middle" class="t">Flask</text><rect x="186" y="200" width="139" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="256" y="219" text-anchor="middle" class="t">Expert Systems</text><rect x="333" y="200" width="73" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="370" y="219" text-anchor="middle" class="t">Docker</text>
 </svg>

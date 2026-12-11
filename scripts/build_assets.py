@@ -14,13 +14,13 @@ ROOT = Path(__file__).resolve().parent.parent
 ASSETS = ROOT / "assets"
 
 # ---- Design tokens -------------------------------------------------------
-BG = "#0A0F1E"
-SURFACE = "#0F1629"
-BORDER = "#1E2A4A"
-TEXT = "#E6EDF7"
-MUTED = "#8A9BBE"
-CYAN = "#38BDF8"
-VIOLET = "#A78BFA"
+BG = "#0B1220"
+SURFACE = "#111B2E"
+BORDER = "#1F2C45"
+TEXT = "#F8FAFC"
+MUTED = "#94A3B8"
+CYAN = "#22D3EE"
+VIOLET = "#3B82F6"
 MINT = "#34D399"
 AMBER = "#FBBF24"
 
@@ -76,10 +76,10 @@ def hero() -> str:
     return f"""
 <svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="t d">
   <title id="t">Youssef Moharm</title>
-  <desc id="d">AI and Machine Learning Engineer and Software Developer from Alexandria, Egypt. An animated neural network sits beside the name.</desc>
+  <desc id="d">AI Engineer, Machine Learning Engineer and Software Developer from Alexandria, Egypt. An animated neural network sits beside the name.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="{BG}"/><stop offset="1" stop-color="#0D1530"/>
+      <stop offset="0" stop-color="{BG}"/><stop offset="1" stop-color="#0F1A33"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" x2="1">
       <stop offset="0" stop-color="{CYAN}"/><stop offset="1" stop-color="{VIOLET}"/>
@@ -91,7 +91,7 @@ def hero() -> str:
       <circle cx="1" cy="1" r="1" fill="{MUTED}" fill-opacity="0.12"/>
     </pattern>
     <style>
-      .e{{stroke:#2A3B6B;stroke-width:1.2;stroke-opacity:.8}}
+      .e{{stroke:#2A3A5C;stroke-width:1.2;stroke-opacity:.8}}
       .s{{stroke:url(#accent);stroke-width:1.6;stroke-dasharray:14 400;stroke-dashoffset:414;opacity:.9;animation:flow 4s linear infinite}}
       @keyframes flow{{to{{stroke-dashoffset:0}}}}
       .n{{animation:pulse 3s ease-in-out infinite}}
@@ -100,8 +100,8 @@ def hero() -> str:
       @keyframes blink{{50%{{opacity:0}}}}
       .label{{font:500 15px {MONO};fill:{MUTED};letter-spacing:1px}}
       .name{{font:700 68px {SANS};fill:{TEXT};letter-spacing:-1px}}
-      .title{{font:600 24px {SANS};fill:url(#accent)}}
-      .tag{{font:400 19px {SANS};fill:{MUTED}}}
+      .title{{font:600 21px {SANS};fill:url(#accent)}}
+      .tag{{font:400 17px {SANS};fill:{MUTED}}}
       .chip{{font:600 13px {MONO};fill:{TEXT};letter-spacing:.5px}}
     </style>
   </defs>
@@ -112,8 +112,8 @@ def hero() -> str:
 
   <text x="64" y="100" class="label">~/youssef-moharm <tspan fill="{MINT}">$</tspan> whoami<tspan class="cursor" fill="{CYAN}"> ▍</tspan></text>
   <text x="60" y="182" class="name">Youssef Moharm</text>
-  <text x="64" y="226" class="title">AI / Machine Learning Engineer · Software Developer</text>
-  <text x="64" y="264" class="tag">Building practical, intelligent software, from models to shipped products.</text>
+  <text x="64" y="226" class="title">AI Engineer · Machine Learning Engineer · Software Developer</text>
+  <text x="64" y="264" class="tag">Building intelligent systems that turn complex problems into practical products.</text>
 
   <g transform="translate(64 300)">
     <rect width="196" height="34" rx="17" fill="{SURFACE}" stroke="{BORDER}"/>

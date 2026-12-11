@@ -2,25 +2,25 @@
   <title id="ct">DefoLoop</title>
   <desc id="cd">Human-in-the-loop visual defect inspection: inspector corrections become versioned training signal. Built for the Meta AI hackathon. Tech: Computer Vision, Anomaly Detection, HITL, Team of 3.</desc>
   <defs>
-    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
     <style>
-      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF7}
-      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8A9BBE}
-      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#E6EDF7}
+      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#F8FAFC}
+      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#94A3B8}
+      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#F8FAFC}
       .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#FBBF24;letter-spacing:1.5px}
       .dot{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
     </style>
   </defs>
   <clipPath id="clip"><rect width="560" height="250" rx="18"/></clipPath>
   <g clip-path="url(#clip)">
-    <rect width="560" height="250" fill="#0F1629"/>
+    <rect width="560" height="250" fill="#111B2E"/>
     <rect width="560" height="4" fill="url(#g)"/>
   </g>
-  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1E2A4A"/>
+  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1F2C45"/>
   <text x="32" y="62" class="h">DefoLoop</text>
   <rect x="440" y="40" width="88" height="26" rx="13" fill="#FBBF24" fill-opacity="0.12" stroke="#FBBF24" stroke-opacity="0.5"/>
   <circle cx="455" cy="53" r="4" fill="#FBBF24" class="dot"/>
   <text x="465" y="57.5" class="s">IN DEV</text>
   <text x="32" y="112" class="b">Human-in-the-loop visual defect inspection:</text><text x="32" y="138" class="b">inspector corrections become versioned training</text><text x="32" y="164" class="b">signal. Built for the Meta AI hackathon.</text>
-  <rect x="32" y="200" width="147" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="106" y="219" text-anchor="middle" class="t">Computer Vision</text><rect x="187" y="200" width="163" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="269" y="219" text-anchor="middle" class="t">Anomaly Detection</text><rect x="358" y="200" width="57" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="387" y="219" text-anchor="middle" class="t">HITL</text><rect x="423" y="200" width="98" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="472" y="219" text-anchor="middle" class="t">Team of 3</text>
+  <rect x="32" y="200" width="147" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="106" y="219" text-anchor="middle" class="t">Computer Vision</text><rect x="187" y="200" width="163" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="269" y="219" text-anchor="middle" class="t">Anomaly Detection</text><rect x="358" y="200" width="57" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="387" y="219" text-anchor="middle" class="t">HITL</text><rect x="423" y="200" width="98" height="28" rx="14" fill="#0B1220" stroke="#1F2C45"/><text x="472" y="219" text-anchor="middle" class="t">Team of 3</text>
 </svg>
