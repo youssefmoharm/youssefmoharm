@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="ct cd">
+  <title id="ct">Text-to-SQL &amp; Doc Chat</title>
+  <desc id="cd">Multi-tenant FastAPI platform: English questions become validated read-only SQL, plus RAG over uploaded documents with citations. Tech: FastAPI, PostgreSQL, pgvector, SQLGlot, RAG, Docker.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <style>
+      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF7}
+      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8A9BBE}
+      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#E6EDF7}
+      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#38BDF8;letter-spacing:1.5px}
+      .dot{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
+    </style>
+  </defs>
+  <clipPath id="clip"><rect width="560" height="250" rx="18"/></clipPath>
+  <g clip-path="url(#clip)">
+    <rect width="560" height="250" fill="#0F1629"/>
+    <rect width="560" height="4" fill="url(#g)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1E2A4A"/>
+  <text x="32" y="62" class="h">Text-to-SQL &amp; Doc Chat</text>
+  <rect x="395" y="40" width="133" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <circle cx="410" cy="53" r="4" fill="#38BDF8" class="dot"/>
+  <text x="420" y="57.5" class="s">OPEN SOURCE</text>
+  <text x="32" y="112" class="b">Multi-tenant FastAPI platform: English questions</text><text x="32" y="138" class="b">become validated read-only SQL, plus RAG over</text><text x="32" y="164" class="b">uploaded documents with citations.</text>
+  <rect x="32" y="200" width="81" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="73" y="219" text-anchor="middle" class="t">FastAPI</text><rect x="121" y="200" width="106" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="174" y="219" text-anchor="middle" class="t">PostgreSQL</text><rect x="235" y="200" width="90" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="280" y="219" text-anchor="middle" class="t">pgvector</text><rect x="333" y="200" width="81" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="374" y="219" text-anchor="middle" class="t">SQLGlot</text><rect x="422" y="200" width="49" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="447" y="219" text-anchor="middle" class="t">RAG</text>
+</svg>
