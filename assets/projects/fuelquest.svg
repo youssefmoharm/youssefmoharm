@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="ct cd">
+  <title id="ct">FuelQuest RL</title>
+  <desc id="cd">Value Iteration vs Q-learning vs REINFORCE in a stochastic, fuel-limited grid world, compared on shared seeds and evaluation. Tech: Reinforcement Learning, NumPy, Pygame.</desc>
+  <defs>
+    <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/></linearGradient>
+    <style>
+      .h{font:700 24px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#E6EDF7}
+      .b{font:400 16px 'Segoe UI',Inter,Ubuntu,'Helvetica Neue',Arial,sans-serif;fill:#8A9BBE}
+      .t{font:600 12px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#E6EDF7}
+      .s{font:700 11px 'JetBrains Mono','Fira Code',Consolas,'Courier New',monospace;fill:#38BDF8;letter-spacing:1.5px}
+      .dot{animation:p 2s ease-in-out infinite} @keyframes p{50%{opacity:.3}}
+    </style>
+  </defs>
+  <clipPath id="clip"><rect width="560" height="250" rx="18"/></clipPath>
+  <g clip-path="url(#clip)">
+    <rect width="560" height="250" fill="#0F1629"/>
+    <rect width="560" height="4" fill="url(#g)"/>
+  </g>
+  <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1E2A4A"/>
+  <text x="32" y="62" class="h">FuelQuest RL</text>
+  <rect x="395" y="40" width="133" height="26" rx="13" fill="#38BDF8" fill-opacity="0.12" stroke="#38BDF8" stroke-opacity="0.5"/>
+  <circle cx="410" cy="53" r="4" fill="#38BDF8" class="dot"/>
+  <text x="420" y="57.5" class="s">OPEN SOURCE</text>
+  <text x="32" y="112" class="b">Value Iteration vs Q-learning vs REINFORCE in a</text><text x="32" y="138" class="b">stochastic, fuel-limited grid world, compared</text><text x="32" y="164" class="b">on shared seeds and evaluation.</text>
+  <rect x="32" y="200" width="204" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="134" y="219" text-anchor="middle" class="t">Reinforcement Learning</text><rect x="244" y="200" width="65" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="277" y="219" text-anchor="middle" class="t">NumPy</text><rect x="317" y="200" width="73" height="28" rx="14" fill="#0A0F1E" stroke="#1E2A4A"/><text x="354" y="219" text-anchor="middle" class="t">Pygame</text>
+</svg>
