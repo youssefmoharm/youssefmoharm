@@ -16,14 +16,17 @@
 
 ## 🚀 Featured projects
 
-| Project | What it does | Stack | Links |
-|---|---|---|---|
-| **[Medical Diagnosis Knowledge-Base System](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-)** | Clinical decision support system with a forward-chaining inference engine. | Rule-based inference · HTML · JavaScript | Code · Live demo coming soon |
-| **[Misinformation Detection in News](https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles)** | Fake-news classifier that combines a fine-tuned RoBERTa model with hand-crafted linguistic features. | PyTorch · Transformers · scikit-learn | Code |
-| **[Medical Image Enhancer](https://github.com/youssefmoharm/image-enhancer)** | Streamlit app for enhancing medical images. | Python · OpenCV · Streamlit | Code |
-| **[Nervee.shop](https://github.com/youssefmoharm/Nervee.shop)** | E-commerce storefront. | TypeScript | Code |
+| Project | What it does | Stack |
+|---|---|---|
+| **[Text-to-SQL Platform](https://github.com/youssefmoharm/iti-text-to-sql-platform)** | Ask questions in English and get safe, tenant-scoped SQL. The SQL guard rewrites queries with an AST and blocks risky functions. | FastAPI · PostgreSQL + pgvector · sqlglot · Docker |
+| **[Misinformation Detection](https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles)** | RoBERTa fused with 8 linguistic features through a learned gate, plus an explainable style-analysis demo. | PyTorch · Transformers · scikit-learn · Streamlit |
+| **[Medical Triage Expert System](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-)** | Rule-based clinical triage with forward chaining and "why/how" explanations. | Python · Flask · Docker |
+| **[Credit Card Fraud Detector](https://github.com/youssefmoharm/Credit-card-fraud-detector-)** | Leak-free imbalanced-learning pipeline with honest PR-AUC evaluation and an interactive app. | scikit-learn · imbalanced-learn · Streamlit |
+| **[Smart City Transport Optimiser](https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-)** | Cairo network routing, MST and DP budget allocation behind a REST API. | Python · FastAPI · NetworkX |
+| **[Image Enhancement Studio](https://github.com/youssefmoharm/image-enhancement)** | Histogram equalisation, filtering, denoising and edge detection, served by a web app. | OpenCV · Flask |
+| **[Pac-Man with A\* Ghosts](https://github.com/youssefmoharm/pacman-game)** | Ghost AI with A* search, with tested game logic. | Python · pygame |
 
-> 🛠️ I'm currently deploying these projects so each one has a live demo you can try. Links will appear here as they go live.
+> 🛠️ I'm deploying these projects so each one has a live demo. Links will appear here as they go live.
 
 ## 💼 Experience
 
