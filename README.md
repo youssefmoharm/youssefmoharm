@@ -155,6 +155,13 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 **Recently updated**
 
 <!-- RECENT:START -->
+| Project | What it is | Last push |
+|---|---|---|
+| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-11 |
+| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | **GitHub description:**  > A reinforcement learning project comparing Value Iteration, Q-learning, and… | 2026-12-11 |
+| [Nervee.shop](https://github.com/youssefmoharm/Nervee.shop) · [demo](https://www.nerveey.shop/) | — | 2026-12-11 |
+| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | — | 2026-12-10 |
+| [ToDo-List](https://github.com/youssefmoharm/ToDo-List) | The Enhanced Todo List App is a Python-based GUI application that helps users manage tasks. It allows… | 2026-12-10 |
 <!-- RECENT:END -->
 
 <sub>The summary card, snake and this list are regenerated daily by GitHub Actions in this repo.</sub>
