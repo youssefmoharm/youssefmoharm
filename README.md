@@ -5,6 +5,12 @@
 </a>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/STATUS-ACTIVE-22C55E?style=flat-square&labelColor=111B2E" alt="Status: active"/>
+  <img src="https://img.shields.io/badge/LOCATION-ALEXANDRIA%2C%20EGYPT-22D3EE?style=flat-square&labelColor=111B2E" alt="Location: Alexandria, Egypt"/>
+  <img src="https://img.shields.io/badge/FOCUS-NLP%20%7C%20GEN%20AI%20%7C%20LLM%20APPS-F43F5E?style=flat-square&labelColor=111B2E" alt="Focus: NLP, Generative AI, LLM applications"/>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3200&pause=1000&color=22D3EE&center=true&vCenter=true&width=700&height=36&lines=Real-time+AI+voice+translation+for+Egyptian+Arabic;Text-to-SQL+%2B+RAG+over+live+databases;Production+e-commerce%2C+shipped+and+live;Explainable+expert+systems+and+NLP+models" alt="Real-time AI voice translation · Text-to-SQL and RAG · production e-commerce · explainable expert systems and NLP"/>
 </p>
 
