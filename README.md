@@ -11,7 +11,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/youssef-moharm-7a0081284"><img src="https://img.shields.io/badge/LinkedIn-0F1629?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
+  <a href="https://www.linkedin.com/in/youssefmoharm"><img src="https://img.shields.io/badge/LinkedIn-0F1629?style=for-the-badge&logo=linkedin&logoColor=38BDF8" alt="LinkedIn"/></a>
   <a href="https://youssefmoharmportfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0F1629?style=for-the-badge&logo=vercel&logoColor=A78BFA" alt="Portfolio website"/></a>
   <a href="mailto:youssefmoharm74@gmail.com"><img src="https://img.shields.io/badge/Email-0F1629?style=for-the-badge&logo=gmail&logoColor=38BDF8" alt="Email"/></a>
   <a href="https://instagram.com/__moharm__"><img src="https://img.shields.io/badge/Instagram-0F1629?style=for-the-badge&logo=instagram&logoColor=A78BFA" alt="Instagram"/></a>
@@ -25,11 +25,12 @@ I'm an **Artificial Intelligence student at Alamein International University** w
 
 I care about problems close to home, like translating spoken **Egyptian Arabic** in real time or giving a local brand a store that actually ships orders, and about doing it properly: validated inputs, honest evaluation, tests and deployment.
 
-| Experience | |
-|---|---|
-| **AI Trainee** · Information Technology Institute (ITI) | Backend development and ML pipelines; multi-tenant Text-to-SQL platform |
-| **Freelance AI Consultant** · Outlier AI | Model evaluation and data-driven insights |
-| **AI Department Member** · IEEE AIU Student Branch | AI projects and technical community work |
+| When | Role | Highlights |
+|---|---|---|
+| **2025 – now** | **AI Member & Organizing Committee** · IEEE, Alexandria | Organized 8+ technical AI workshops reaching 150+ students; mentored 20+ junior members in ML and software engineering |
+| **Jan – Oct 2025** | **AI & Machine Learning Trainee** · Information Technology Institute (ITI) | 6-month, 500+ hour AI/ML program; multilingual NLP chatbot; Java/Python backends; multi-tenant Text-to-SQL platform |
+| **2024 – 2025** | **Freelance AI Consultant** · Outlier AI (remote) | Refined 500+ training datasets; evaluated model outputs across computer vision, NLP and reasoning |
+| **2023 – 2027** | **B.Sc. Artificial Intelligence** · Alamein International University | Algorithms, databases, machine learning, data structures; a deployable project in every major course |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -122,7 +123,29 @@ I care about problems close to home, like translating spoken **Egyptian Arabic**
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 05 · Currently Exploring
+## 05 · Proof of Work
+
+| Result | Where |
+|---|---|
+| **0.9733 F1 / accuracy** on the WELFake benchmark; real-news recall up from 0.97 to 0.99 over a plain RoBERTa baseline | [Misinformation Detector](https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles) |
+| **~1.2–1.5 s median latency** for spoken Egyptian Arabic ⇄ English / French translation on live calls | [CYRKIL](https://github.com/youssefmoharm/cyrkil-live-voice-translation) |
+| **Live in production**: a real streetwear store taking orders | [NERVE](https://www.nerveey.shop/) |
+| **Meta AI Developer Hackathon** team project (Oct – Nov 2026) | [DefoLoop](https://github.com/Muhammed-Farrag/DefoLoop) |
+
+**Certifications (21):** Machine Learning · Neural Networks · Image Processing · Statistics · Databases · Computer Networks · Web Programming · C++ · Java (ITI) &nbsp;·&nbsp; Building Multi-Agent Knowledge-Based Systems (Microsoft) &nbsp;·&nbsp; Intro to AI · Databases (IBM) &nbsp;·&nbsp; Data Structures, Relational DBs, Agile & Scrum, Quality Software Engineering, Digital Systems, FPGA HDL, Selenium (Coursera). [View them on my portfolio →](https://youssefmoharmportfolio.vercel.app/#certificates)
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 06 · Recently Updated
+
+<!-- RECENT:START -->
+<!-- RECENT:END -->
+
+<sub>This list updates itself daily through <code>.github/workflows/recent.yml</code>.</sub>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+## 07 · Currently Exploring
 
 ```python
 exploring = {
@@ -136,12 +159,12 @@ exploring = {
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 06 · Let's Connect
+## 08 · Let's Connect
 
 Open to **AI / ML engineering internships**, collaborations and research projects. The fastest way to reach me is LinkedIn or email.
 
 <p>
-  <a href="https://www.linkedin.com/in/youssef-moharm-7a0081284"><img src="https://img.shields.io/badge/LinkedIn-Youssef_Moharm-0F1629?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=0A0F1E" alt="LinkedIn: Youssef Moharm"/></a>
+  <a href="https://www.linkedin.com/in/youssefmoharm"><img src="https://img.shields.io/badge/LinkedIn-Youssef_Moharm-0F1629?style=flat-square&logo=linkedin&logoColor=38BDF8&labelColor=0A0F1E" alt="LinkedIn: Youssef Moharm"/></a>
   <a href="mailto:youssefmoharm74@gmail.com"><img src="https://img.shields.io/badge/Email-youssefmoharm74%40gmail.com-0F1629?style=flat-square&logo=gmail&logoColor=38BDF8&labelColor=0A0F1E" alt="Email: youssefmoharm74@gmail.com"/></a>
   <a href="https://youssefmoharmportfolio.vercel.app"><img src="https://img.shields.io/badge/Web-youssefmoharmportfolio.vercel.app-0F1629?style=flat-square&logo=vercel&logoColor=A78BFA&labelColor=0A0F1E" alt="Portfolio: youssefmoharmportfolio.vercel.app"/></a>
 </p>
