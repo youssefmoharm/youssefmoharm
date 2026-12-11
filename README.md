@@ -18,9 +18,9 @@
 
 | Project | What it does | Stack | Links |
 |---|---|---|---|
-| **[Medical Diagnosis Knowledge-Base System](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-)** | Clinical decision support system with a forward-chaining inference engine that explains which rules led to each suggested diagnosis. | Python · Expert systems · HTML/JS | Code · Live demo coming soon |
+| **[Medical Diagnosis Knowledge-Base System](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-)** | Clinical decision support system with a forward-chaining inference engine. | Rule-based inference · HTML · JavaScript | Code · Live demo coming soon |
 | **[Misinformation Detection in News](https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles)** | Fake-news classifier that combines a fine-tuned RoBERTa model with hand-crafted linguistic features. | PyTorch · Transformers · scikit-learn | Code |
-| **[Medical Image Enhancer](https://github.com/youssefmoharm/image-enhancer)** | Streamlit app that enhances medical images (contrast, denoising, sharpening) for easier reading. | Python · OpenCV · Streamlit | Code |
+| **[Medical Image Enhancer](https://github.com/youssefmoharm/image-enhancer)** | Streamlit app for enhancing medical images. | Python · OpenCV · Streamlit | Code |
 | **[Nervee.shop](https://github.com/youssefmoharm/Nervee.shop)** | E-commerce storefront. | TypeScript | Code |
 
 > 🛠️ I'm currently deploying these projects so each one has a live demo you can try. Links will appear here as they go live.
