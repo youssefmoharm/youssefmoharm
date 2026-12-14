@@ -163,8 +163,8 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <!-- RECENT:START -->
 | Project | What it is | Last push |
 |---|---|---|
+| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | **GitHub description:**  > A reinforcement learning project comparing Value Iteration, Q-learning, and… | 2026-12-14 |
 | [Modaragna](https://github.com/youssefmoharm/Modaragna) · [demo](https://modaragna-demo.vercel.app) | — | 2026-12-13 |
-| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | **GitHub description:**  > A reinforcement learning project comparing Value Iteration, Q-learning, and… | 2026-12-12 |
 | [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-11 |
 | [Nervee.shop](https://github.com/youssefmoharm/Nervee.shop) · [demo](https://www.nerveey.shop/) | — | 2026-12-11 |
 | [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | — | 2026-12-10 |
