@@ -99,7 +99,7 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/Refuel-Reach"><img src="assets/projects/fuelquest.svg" width="100%" alt="FuelQuest RL: Value Iteration, Q-learning and REINFORCE compared in a fuel-limited grid world"/></a>
-      <p align="center"><a href="https://github.com/youssefmoharm/Refuel-Reach">Repository</a></p>
+      <p align="center"><a href="https://github.com/youssefmoharm/Refuel-Reach">Repository</a> · <a href="https://refuel-reach.vercel.app">Live demo</a></p>
     </td>
   </tr>
 </table>
