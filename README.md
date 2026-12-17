@@ -69,7 +69,7 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/iti-text-to-sql-platform"><img src="assets/projects/text-to-sql.svg" width="100%" alt="Text-to-SQL and Document Chat: multi-tenant FastAPI platform with validated SQL and RAG"/></a>
-      <p align="center"><a href="https://github.com/youssefmoharm/iti-text-to-sql-platform">Repository</a></p>
+      <p align="center"><a href="https://github.com/youssefmoharm/iti-text-to-sql-platform">Repository</a> · <a href="https://iti-text-to-sql-platform.vercel.app">Live app</a></p>
     </td>
   </tr>
   <tr>
@@ -85,17 +85,17 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles"><img src="assets/projects/misinformation.svg" width="100%" alt="Misinformation Detector: RoBERTa fused with linguistic features through a learned gate"/></a>
-      <p align="center"><a href="https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles">Repository</a></p>
+      <p align="center"><a href="https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles">Repository</a> · <a href="https://second-read-youssef-moharm.vercel.app">Live demo</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/Muhammed-Farrag/DefoLoop"><img src="assets/projects/defoloop.svg" width="100%" alt="DefoLoop: human-in-the-loop visual defect inspection, in development for the Meta AI hackathon"/></a>
-      <p align="center"><a href="https://github.com/Muhammed-Farrag/DefoLoop">Repository</a> · <sub>team project, in development</sub></p>
+      <a href="https://github.com/youssefmoharm/Credit-card-fraud-detector-"><img src="assets/projects/fraudguard.svg" width="100%" alt="FraudGuard: credit card fraud detection with a live threshold slider"/></a>
+      <p align="center"><a href="https://github.com/youssefmoharm/Credit-card-fraud-detector-">Repository</a> · <a href="https://credit-card-fraud-detector-zeta.vercel.app">Live demo</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-"><img src="assets/projects/medtriage.svg" width="100%" alt="MedTriage Expert System: forward-chaining clinical decision support with explanations"/></a>
-      <p align="center"><a href="https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-">Repository</a></p>
+      <p align="center"><a href="https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-">Repository</a> · <a href="https://medtriage-eta.vercel.app">Live app</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/Refuel-Reach"><img src="assets/projects/fuelquest.svg" width="100%" alt="FuelQuest RL: Value Iteration, Q-learning and REINFORCE compared in a fuel-limited grid world"/></a>
@@ -106,7 +106,7 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 
 <p align="center">
   <sub>More work:
-  <a href="https://github.com/youssefmoharm/Credit-card-fraud-detector-">Credit Card Fraud Detector</a> ·
+  <a href="https://image-enhancer-ten-kappa.vercel.app">Image Enhancer (live)</a> ·
   <a href="https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-">Smart City Transport Optimiser</a> ·
   <a href="https://github.com/youssefmoharm/image-enhancement">Medical Image Enhancement</a> ·
   <a href="https://github.com/youssefmoharm/pacman-game">Pac-Man with A* Ghosts</a> ·
@@ -125,13 +125,13 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 | **NERVE** | A local streetwear brand needed a real online store | Catalogue with size variants, cart, wishlist, guest checkout, COD, discount codes, order tracking, admin dashboard | Built it (own repo) |
 | **Examly** | Teachers spend hours building online exams | Exam creation and delivery; Telegram bot turns MCQ PDFs into scheduled exams | Contributor on a team project ([KerolosNader69/examly](https://github.com/KerolosNader69/examly)) |
 | **Misinformation Detector** | Fake news is hard to spot from text alone | RoBERTa + 8 linguistic features with gated fusion; 0.9733 F1 on WELFake; style-analysis demo | Built it (own repo) |
-| **DefoLoop** | Defect detectors miss defects and don't learn from inspectors | Pixel-level anomaly maps, inspector review, corrections as versioned training data (research prototype) | One of a three-engineer team ([Muhammed-Farrag/DefoLoop](https://github.com/Muhammed-Farrag/DefoLoop)) |
+| **FraudGuard** | Fraud is so rare that accuracy is meaningless | Imbalance-aware pipelines, PR AUC model comparison, threshold slider, web demo on Vercel, tests and CI | Built it (own repo) |
 | **MedTriage** | Rule-based triage that clinicians can audit | Forward chaining, MYCIN certainty factors, LEX/MEA conflict resolution, WHY/HOW explanations, tests and CI | Built it (own repo) |
 | **FuelQuest RL** | Comparing RL families fairly in one environment | Value Iteration, Q-learning and REINFORCE on shared seeds, fuel and hazards, Pygame visualizer | Built it (own repo) |
 
 </details>
 
-<p align="center"><sub>More: <a href="https://github.com/youssefmoharm/Credit-card-fraud-detector-">Fraud Detector</a> · <a href="https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-">Smart City Optimiser</a> · <a href="https://github.com/youssefmoharm/image-enhancement">Image Enhancement</a> · <a href="https://github.com/youssefmoharm/pacman-game">Pac-Man A*</a> · <a href="https://github.com/youssefmoharm?tab=repositories">All repositories</a></sub></p>
+<p align="center"><sub>More: <a href="https://image-enhancer-ten-kappa.vercel.app">Image Enhancer (live)</a> · <a href="https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-">Smart City Optimiser</a> · <a href="https://github.com/youssefmoharm/image-enhancement">Image Enhancement</a> · <a href="https://github.com/youssefmoharm/pacman-game">Pac-Man A*</a> · <a href="https://github.com/youssefmoharm?tab=repositories">All repositories</a></sub></p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
