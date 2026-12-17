@@ -163,11 +163,11 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <!-- RECENT:START -->
 | Project | What it is | Last push |
 |---|---|---|
+| [Detecting-Misinformation-in-News-Articles](https://github.com/youssefmoharm/Detecting-Misinformation-in-News-Articles) | Fake news detection using a hybrid RoBERTa + linguistic features model with gated fusion — AIE241 NLP… | 2026-12-16 |
+| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) · [demo](https://medtriage-eta.vercel.app) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-16 |
+| [iti-text-to-sql-platform](https://github.com/youssefmoharm/iti-text-to-sql-platform) · [demo](https://iti-text-to-sql-platform.vercel.app) | — | 2026-12-16 |
+| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | — | 2026-12-16 |
 | [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | **GitHub description:**  > A reinforcement learning project comparing Value Iteration, Q-learning, and… | 2026-12-14 |
-| [Modaragna](https://github.com/youssefmoharm/Modaragna) · [demo](https://modaragna-demo.vercel.app) | — | 2026-12-13 |
-| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-11 |
-| [Nervee.shop](https://github.com/youssefmoharm/Nervee.shop) · [demo](https://www.nerveey.shop/) | — | 2026-12-11 |
-| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | — | 2026-12-10 |
 <!-- RECENT:END -->
 
 <sub>The summary card, snake and this list are regenerated daily by GitHub Actions in this repo.</sub>
