@@ -17,6 +17,19 @@ README = Path(__file__).resolve().parent.parent / "README.md"
 START, END = "<!-- RECENT:START -->", "<!-- RECENT:END -->"
 LIMIT = 5
 
+# Repositories with nothing for a visitor to open yet.
+SKIP = {"modaragna"}
+
+# Shown instead of the GitHub description where that is missing or misleading.
+DESCRIPTIONS = {
+    "youssefmoharmportfolio": "Personal portfolio site: React, Three.js and an assistant that answers questions about my work",
+    "nervee.shop": "Production e-commerce store for an Egyptian streetwear brand, on React and Supabase",
+    "iti-text-to-sql-platform": "Multi-tenant text-to-SQL and document chat with validated, read-only SQL",
+    "refuel-reach": "Value Iteration, Q-learning and REINFORCE compared in a grid world with limited fuel",
+    "hospital-system": "Desktop Java app for patients, appointments and billing, built on a BST and priority queues",
+    "transportation-company": "Desktop Java app for booking trips and managing drivers and vehicles",
+}
+
 
 def fetch_repos(owner: str) -> list[dict]:
     url = f"https://api.github.com/users/{owner}/repos?per_page=100&sort=pushed&type=owner"
@@ -31,9 +44,9 @@ def fetch_repos(owner: str) -> list[dict]:
 def render(repos: list[dict], owner: str) -> str:
     rows = ["| Project | What it is | Last push |", "|---|---|---|"]
     for r in repos:
-        if r["fork"] or r["private"] or r["name"].lower() == owner.lower():
+        if r["fork"] or r["private"] or r["name"].lower() in SKIP | {owner.lower()}:
             continue
-        desc = (r.get("description") or "").replace("|", "\\|").replace("\n", " ").strip()
+        desc = (DESCRIPTIONS.get(r["name"].lower()) or r.get("description") or "").replace("|", "\\|").replace("\n", " ").strip()
         if len(desc) > 110:
             desc = desc[:107].rsplit(" ", 1)[0] + "…"
         link = f"[{r['name']}]({r['html_url']})"
