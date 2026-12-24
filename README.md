@@ -107,9 +107,6 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <p align="center">
   <sub>More work:
   <a href="https://image-enhancer-ten-kappa.vercel.app">Image Enhancer (live)</a> ·
-  <a href="https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-">Smart City Transport Optimiser</a> ·
-  <a href="https://github.com/youssefmoharm/image-enhancement">Medical Image Enhancement</a> ·
-  <a href="https://github.com/youssefmoharm/pacman-game">Pac-Man with A* Ghosts</a> ·
   <a href="https://github.com/youssefmoharm?tab=repositories">All repositories</a></sub>
 </p>
 
@@ -124,14 +121,12 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 | **Text-to-SQL & Doc Chat** | Non-technical users can't query company databases safely | Tenant-scoped auth, encrypted credentials, SQLGlot read-only validation, row/column permissions, document RAG with citations | Built it during ITI (own repo) |
 | **NERVE** | A local streetwear brand needed a real online store | Catalogue with size variants, cart, wishlist, guest checkout, COD, discount codes, order tracking, admin dashboard | Built it (own repo) |
 | **Examly** | Teachers spend hours building online exams | Exam creation and delivery; Telegram bot turns MCQ PDFs into scheduled exams | Contributor on a team project ([KerolosNader69/examly](https://github.com/KerolosNader69/examly)) |
-| **Misinformation Detector** | Fake news is hard to spot from text alone | RoBERTa + 8 linguistic features with gated fusion; 0.9733 F1 on WELFake; style-analysis demo | Built it (own repo) |
-| **FraudGuard** | Fraud is so rare that accuracy is meaningless | Imbalance-aware pipelines, PR AUC model comparison, threshold slider, web demo on Vercel, tests and CI | Built it (own repo) |
+| **Misinformation Detector** | Fake news is hard to spot from text alone | TF-IDF + 8 style features, 95.9% accuracy on 7,965 held-out articles; runs in the browser; RoBERTa hybrid implemented | Data cleaning and feature engineering in a team of three |
+| **FraudGuard** | Fraud is so rare that accuracy is meaningless | Imbalance-aware pipelines, PR AUC model comparison, threshold slider, web demo on Vercel, tests and CI | Course project with two teammates (own repo) |
 | **MedTriage** | Rule-based triage that clinicians can audit | Forward chaining, MYCIN certainty factors, LEX/MEA conflict resolution, WHY/HOW explanations, tests and CI | Built it (own repo) |
-| **FuelQuest RL** | Comparing RL families fairly in one environment | Value Iteration, Q-learning and REINFORCE on shared seeds, fuel and hazards, Pygame visualizer | Built it (own repo) |
+| **FuelQuest RL** | Comparing RL families fairly in one environment | Value Iteration, Q-learning and REINFORCE on shared seeds, fuel and hazards, Pygame visualizer | Q-learning and REINFORCE agents, in a team project |
 
 </details>
-
-<p align="center"><sub>More: <a href="https://image-enhancer-ten-kappa.vercel.app">Image Enhancer (live)</a> · <a href="https://github.com/youssefmoharm/Smart-City-Transportation-Network-Optimization-">Smart City Optimiser</a> · <a href="https://github.com/youssefmoharm/image-enhancement">Image Enhancement</a> · <a href="https://github.com/youssefmoharm/pacman-game">Pac-Man A*</a> · <a href="https://github.com/youssefmoharm?tab=repositories">All repositories</a></sub></p>
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -163,11 +158,11 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <!-- RECENT:START -->
 | Project | What it is | Last push |
 |---|---|---|
-| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | — | 2026-12-20 |
-| [Modaragna](https://github.com/youssefmoharm/Modaragna) · [demo](https://modaragna-demo.vercel.app) | — | 2026-12-17 |
-| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | — | 2026-12-17 |
-| [Hospital-system](https://github.com/youssefmoharm/Hospital-system) | The Hospital Management System is software that streamlines hospital operations, including patient… | 2026-12-17 |
-| [transportation-company](https://github.com/youssefmoharm/transportation-company) | A reliable transportation company offering efficient and safe travel solutions. We provide a range of… | 2026-12-17 |
+| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | Value Iteration, Q-learning and REINFORCE compared in a grid world with limited fuel | 2026-12-20 |
+| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | Personal portfolio site: React, Three.js and an assistant that answers questions about my work | 2026-12-17 |
+| [Hospital-system](https://github.com/youssefmoharm/Hospital-system) | Desktop Java app for patients, appointments and billing, built on a BST and priority queues | 2026-12-17 |
+| [transportation-company](https://github.com/youssefmoharm/transportation-company) | Desktop Java app for booking trips and managing drivers and vehicles | 2026-12-17 |
+| [Credit-card-fraud-detector-](https://github.com/youssefmoharm/Credit-card-fraud-detector-) · [demo](https://credit-card-fraud-detector-zeta.vercel.app) | This project is focused on detecting fraudulent credit card transactions using machine learning… | 2026-12-17 |
 <!-- RECENT:END -->
 
 <sub>The summary card, snake and this list are regenerated daily by GitHub Actions in this repo.</sub>
