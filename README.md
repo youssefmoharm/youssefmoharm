@@ -158,11 +158,11 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <!-- RECENT:START -->
 | Project | What it is | Last push |
 |---|---|---|
-| [Refuel-Reach](https://github.com/youssefmoharm/Refuel-Reach) | Value Iteration, Q-learning and REINFORCE compared in a grid world with limited fuel | 2026-12-20 |
-| [youssefmoharmportfolio](https://github.com/youssefmoharm/youssefmoharmportfolio) · [demo](https://youssefmoharmportfolio.vercel.app) | Personal portfolio site: React, Three.js and an assistant that answers questions about my work | 2026-12-17 |
-| [Hospital-system](https://github.com/youssefmoharm/Hospital-system) | Desktop Java app for patients, appointments and billing, built on a BST and priority queues | 2026-12-17 |
-| [transportation-company](https://github.com/youssefmoharm/transportation-company) | Desktop Java app for booking trips and managing drivers and vehicles | 2026-12-17 |
-| [Credit-card-fraud-detector-](https://github.com/youssefmoharm/Credit-card-fraud-detector-) · [demo](https://credit-card-fraud-detector-zeta.vercel.app) | This project is focused on detecting fraudulent credit card transactions using machine learning… | 2026-12-17 |
+| [image-enhancer](https://github.com/youssefmoharm/image-enhancer) · [demo](https://image-enhancer-ten-kappa.vercel.app) | This project is a Streamlit-based web application designed to enhance medical images using advanced image… | 2026-12-24 |
+| [transportation-company](https://github.com/youssefmoharm/transportation-company) | Desktop Java app for booking trips and managing drivers and vehicles | 2026-12-24 |
+| [Hospital-system](https://github.com/youssefmoharm/Hospital-system) | Desktop Java app for patients, appointments and billing, built on a BST and priority queues | 2026-12-24 |
+| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) · [demo](https://medtriage-eta.vercel.app) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-24 |
+| [cyrkil-live-voice-translation](https://github.com/youssefmoharm/cyrkil-live-voice-translation) | Real-time AI-powered voice translation platform for video calls between Egyptian Arabic, American English,… | 2026-12-24 |
 <!-- RECENT:END -->
 
 <sub>The summary card, snake and this list are regenerated daily by GitHub Actions in this repo.</sub>
