@@ -40,11 +40,12 @@ INTRO = [
     ("AI student at Alamein International University", ""),
     ("building real-time voice translation with ", "VOLINGO"),
 ]
+PORTFOLIO = "https://youssefmoharmportfolio.vercel.app"
 VOLINGO = "https://volingo-live-voice-translation-production-0bc335ed.up.railway.app/"
 
 # icon, title, subtitle, url
 LINKS = [
-    ("globe", "Portfolio", "see my work", "https://youssefmoharmportfolio.vercel.app"),
+    ("globe", "Portfolio", "see my work", PORTFOLIO),
     ("linkedin", "LinkedIn", "in/youssefmoharm", "https://www.linkedin.com/in/youssefmoharm"),
     ("mail", "Email", "say hi", "mailto:youssefmoharm74@gmail.com"),
     ("repo", "Repos", "@youssefmoharm", f"https://github.com/{LOGIN}?tab=repositories"),
@@ -377,7 +378,14 @@ def city(d) -> str:
 
 
 def projects() -> None:
-    slice_("projects", 106, heading("projects", 4) + prompt(91, "ls ~/projects --featured"))
+    slice_("projects", 104, heading("projects", 4) + prompt(91, "open ~/portfolio/island", " # every building is a project"))
+    # island.webp sits here: a recording of the 3D island on the portfolio site.
+    hint = "turn the island yourself on my portfolio →"
+    w = len(hint) * 7.5 + 36
+    b = (f'<rect x="{(W - w) / 2:.1f}" y="6.5" width="{w:.1f}" height="32" fill="{CARD}" stroke="{EDGE}"/>'
+         + t(W / 2, 27, hint, 12.5, CYAN, "b", "middle"))
+    slice_("island-link", 58, b)
+    slice_("projects-list", 48, prompt(33, "ls ~/projects --featured"))
     for i, (slug, title, tag, lines, stack, repo, live, live_label) in enumerate(PROJECTS):
         right = i % 2
         x0 = right * 420
@@ -541,12 +549,21 @@ def link(url, inner) -> str:
     return f'<a href="{escape(url)}">{inner}</a>' if url else inner
 
 
+def island() -> str:
+    alt = ("A small 3D island that slowly turns. Every building is a project: VoLingo, Text-to-SQL, NERVE, "
+           "Fake news, Diagnosis, Examly, Fraud and Image enhancer.")
+    return ('<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/island-still.webp">'
+            f'<img src="./assets/terminal/island.webp" width="100%" align="top" alt="{alt}"></picture>')
+
+
 def readme(stats_alt, city_alt, recents) -> str:
     out = ['<p align="center">',
            img("header", "Youssef Moharm. " + ". ".join(a + b for a, b in INTRO) + ". Open to AI and ML internships."),
            img("links", "Links"),
            "".join(link(u, img(f"links/{ic}", f"{ti}: {su}", "20%")) for ic, ti, su, u in LINKS),
-           img("stats", stats_alt), img("contribution-city", city_alt), img("projects", "Featured projects")]
+           img("stats", stats_alt), img("contribution-city", city_alt), img("projects", "Featured projects"),
+           link(PORTFOLIO, island()), link(PORTFOLIO, img("island-link", "Turn the island yourself on my portfolio")),
+           img("projects-list", "Project list")]
     for i in range(0, len(PROJECTS), 2):
         pair = PROJECTS[i:i + 2]
         out.append("".join(link(p[6] or p[5], img(f"projects/{p[0]}", f"{p[1]}. {' '.join(p[3]).replace('forward- ', 'forward-')} {p[4]}", "50%")) for p in pair))
