@@ -64,8 +64,8 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/youssefmoharm/cyrkil-live-voice-translation"><img src="assets/projects/cyrkil.svg" width="100%" alt="CYRKIL Live Translation: real-time translated video calls between Egyptian Arabic, English and French"/></a>
-      <p align="center"><a href="https://github.com/youssefmoharm/cyrkil-live-voice-translation">Repository</a> · <a href="https://cyrkil-live-voice-translation-production-0bc335ed.up.railway.app/">Live app</a> · <a href="https://github.com/youssefmoharm/cyrkil-live-voice-translation/releases/latest">Android APK</a></p>
+      <a href="https://github.com/youssefmoharm/Volingo-live-voice-translation"><img src="assets/projects/volingo.svg" width="100%" alt="VoLingo Live Translation: real-time translated video calls between Egyptian Arabic, English and French"/></a>
+      <p align="center"><a href="https://github.com/youssefmoharm/Volingo-live-voice-translation">Repository</a> · <a href="https://volingo-live-voice-translation-production-0bc335ed.up.railway.app/">Live app</a> · <a href="https://github.com/youssefmoharm/Volingo-live-voice-translation/releases/latest">Android APK</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/youssefmoharm/iti-text-to-sql-platform"><img src="assets/projects/text-to-sql.svg" width="100%" alt="Text-to-SQL and Document Chat: multi-tenant FastAPI platform with validated SQL and RAG"/></a>
@@ -117,13 +117,13 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 
 | Project | Problem it solves | Main features | My role |
 |---|---|---|---|
-| **CYRKIL** | Live call translation rarely supports spoken Egyptian Arabic | WebRTC video, in-browser speech recognition, LLM translation with fallbacks, streamed neural voice, PWA + Android APK | Built it (own repo) |
+| **VoLingo** | Live call translation rarely supports spoken Egyptian Arabic | WebRTC video, in-browser speech recognition, LLM translation with fallbacks, streamed neural voice, PWA + Android APK | Built it (own repo) |
 | **Text-to-SQL & Doc Chat** | Non-technical users can't query company databases safely | Tenant-scoped auth, encrypted credentials, SQLGlot read-only validation, row/column permissions, document RAG with citations | Built it during ITI (own repo) |
 | **NERVE** | A local streetwear brand needed a real online store | Catalogue with size variants, cart, wishlist, guest checkout, COD, discount codes, order tracking, admin dashboard | Built it (own repo) |
 | **Examly** | Teachers spend hours building online exams | Exam creation and delivery; Telegram bot turns MCQ PDFs into scheduled exams | Contributor on a team project ([KerolosNader69/examly](https://github.com/KerolosNader69/examly)) |
 | **Misinformation Detector** | Fake news is hard to spot from text alone | TF-IDF + 8 style features, 95.9% accuracy on 7,965 held-out articles; runs in the browser; RoBERTa hybrid implemented | Data cleaning and feature engineering in a team of three |
 | **FraudGuard** | Fraud is so rare that accuracy is meaningless | Imbalance-aware pipelines, PR AUC model comparison, threshold slider, web demo on Vercel, tests and CI | Course project with two teammates (own repo) |
-| **MedTriage** | Rule-based triage that clinicians can audit | Forward chaining, MYCIN certainty factors, LEX/MEA conflict resolution, WHY/HOW explanations, tests and CI | Built it (own repo) |
+| **MedTriage** | Rule-based triage that clinicians can audit | Forward chaining, conflict resolution by urgency then confidence, WHY/HOW explanations, tests and CI | Built it (own repo) |
 | **FuelQuest RL** | Comparing RL families fairly in one environment | Value Iteration, Q-learning and REINFORCE on shared seeds, fuel and hazards, Pygame visualizer | Q-learning and REINFORCE agents, in a team project |
 
 </details>
@@ -161,8 +161,8 @@ I pick problems close to home, like translating spoken Egyptian Arabic in real t
 | [image-enhancer](https://github.com/youssefmoharm/image-enhancer) · [demo](https://image-enhancer-ten-kappa.vercel.app) | This project is a Streamlit-based web application designed to enhance medical images using advanced image… | 2026-12-24 |
 | [transportation-company](https://github.com/youssefmoharm/transportation-company) | Desktop Java app for booking trips and managing drivers and vehicles | 2026-12-24 |
 | [Hospital-system](https://github.com/youssefmoharm/Hospital-system) | Desktop Java app for patients, appointments and billing, built on a BST and priority queues | 2026-12-24 |
-| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) · [demo](https://medtriage-eta.vercel.app) | Clinical decision support system with forward-chaining inference engine, MYCIN-style confidence factors,… | 2026-12-24 |
-| [cyrkil-live-voice-translation](https://github.com/youssefmoharm/cyrkil-live-voice-translation) | Real-time AI-powered voice translation platform for video calls between Egyptian Arabic, American English,… | 2026-12-24 |
+| [medical-diagnosis-knowledge-base-system-](https://github.com/youssefmoharm/medical-diagnosis-knowledge-base-system-) · [demo](https://medtriage-eta.vercel.app) | Rule-based triage demo with a forward-chaining engine that explains every result | 2026-12-24 |
+| [Volingo-live-voice-translation](https://github.com/youssefmoharm/Volingo-live-voice-translation) | Real-time AI-powered voice translation platform for video calls between Egyptian Arabic, American English,… | 2026-12-24 |
 <!-- RECENT:END -->
 
 <sub>The summary card, snake and this list are regenerated daily by GitHub Actions in this repo.</sub>
