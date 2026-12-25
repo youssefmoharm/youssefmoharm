@@ -2,12 +2,9 @@ name: Contribution snake
 
 # Draws the animated contribution-grid snake shown in the README and
 # publishes it to the `output` branch.
+# Not shown in the README any more, so it only runs by hand.
 on:
-  schedule:
-    - cron: "0 3 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
 
 permissions:
   contents: write

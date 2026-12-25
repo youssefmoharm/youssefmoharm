@@ -2,13 +2,9 @@ name: Profile summary cards
 
 # Generates profile-summary-card-output/ (contribution history, languages, stats)
 # with the built-in GITHUB_TOKEN. No personal token is needed.
+# Not shown in the README any more, so it only runs by hand.
 on:
-  schedule:
-    - cron: "0 4 * * *"
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: [.github/workflows/summary-cards.yml]
 
 permissions:
   contents: write
