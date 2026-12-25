@@ -552,7 +552,9 @@ def link(url, inner) -> str:
 def island() -> str:
     alt = ("A small 3D island that slowly turns. Every building is a project: VoLingo, Text-to-SQL, NERVE, "
            "Fake news, Diagnosis, Examly, Fraud and Image enhancer.")
-    return ('<picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/terminal/island-still.webp">'
+    # GitHub does not reliably resolve relative paths in srcset, so that one is absolute.
+    raw = f"https://raw.githubusercontent.com/{LOGIN}/{LOGIN}/main/assets/terminal/island-still.webp"
+    return (f'<picture><source media="(prefers-reduced-motion: reduce)" srcset="{raw}">'
             f'<img src="./assets/terminal/island.webp" width="100%" align="top" alt="{alt}"></picture>')
 
 
