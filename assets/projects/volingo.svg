@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="250" viewBox="0 0 560 250" role="img" aria-labelledby="ct cd">
-  <title id="ct">CYRKIL Live Translation</title>
+  <title id="ct">VoLingo Live Translation</title>
   <desc id="cd">Real-time translated video calls between two phones: Egyptian Arabic ⇄ English / French, spoken back in a natural voice in ~1.5 s. Tech: React, TypeScript, WebRTC, Fastify, LLMs, Azure Speech.</desc>
   <defs>
     <linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#22D3EE"/><stop offset="1" stop-color="#3B82F6"/></linearGradient>
@@ -17,7 +17,7 @@
     <rect width="560" height="4" fill="url(#g)"/>
   </g>
   <rect x="0.5" y="0.5" width="559" height="249" rx="18" fill="none" stroke="#1F2C45"/>
-  <text x="32" y="62" class="h">CYRKIL Live Translation</text>
+  <text x="32" y="62" class="h">VoLingo Live Translation</text>
   <rect x="458" y="40" width="70" height="26" rx="13" fill="#34D399" fill-opacity="0.12" stroke="#34D399" stroke-opacity="0.5"/>
   <circle cx="473" cy="53" r="4" fill="#34D399" class="dot"/>
   <text x="483" y="57.5" class="s">LIVE</text>

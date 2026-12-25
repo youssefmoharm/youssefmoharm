@@ -185,7 +185,7 @@ def footer() -> str:
 
 # ---- Project cards -------------------------------------------------------
 PROJECTS = [
-    dict(slug="cyrkil", title="CYRKIL Live Translation", status="LIVE",
+    dict(slug="volingo", title="VoLingo Live Translation", status="LIVE",
          lines=["Real-time translated video calls between two", "phones: Egyptian Arabic ⇄ English / French,", "spoken back in a natural voice in ~1.5 s."],
          tags=["React", "TypeScript", "WebRTC", "Fastify", "LLMs", "Azure Speech"]),
     dict(slug="text-to-sql", title="Text-to-SQL & Doc Chat", status="RESEARCH",
@@ -204,7 +204,7 @@ PROJECTS = [
          lines=["Human-in-the-loop visual defect inspection:", "inspector corrections become versioned training", "signal. Built for the Meta AI hackathon."],
          tags=["Computer Vision", "Anomaly Detection", "HITL", "Team of 3"]),
     dict(slug="medtriage", title="MedTriage Expert System", status="RESEARCH",
-         lines=["Clinical decision support with a forward-chaining", "inference engine, MYCIN-style confidence factors", "and WHY / HOW explanations."],
+         lines=["Clinical decision support with a forward-chaining", "inference engine, urgency-ranked results and", "WHY / HOW explanations."],
          tags=["Python", "Flask", "Expert Systems", "Docker"]),
     dict(slug="fuelquest", title="FuelQuest RL", status="RESEARCH",
          lines=["Value Iteration vs Q-learning vs REINFORCE in a", "stochastic, fuel-limited grid world, compared", "on shared seeds and evaluation."],

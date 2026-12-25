@@ -26,6 +26,7 @@ DESCRIPTIONS = {
     "nervee.shop": "Production e-commerce store for an Egyptian streetwear brand, on React and Supabase",
     "iti-text-to-sql-platform": "Multi-tenant text-to-SQL and document chat with validated, read-only SQL",
     "refuel-reach": "Value Iteration, Q-learning and REINFORCE compared in a grid world with limited fuel",
+    "medical-diagnosis-knowledge-base-system-": "Rule-based triage demo with a forward-chaining engine that explains every result",
     "hospital-system": "Desktop Java app for patients, appointments and billing, built on a BST and priority queues",
     "transportation-company": "Desktop Java app for booking trips and managing drivers and vehicles",
 }
