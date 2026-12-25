@@ -38,7 +38,7 @@ STATUS = "ONLINE · OPEN TO AI/ML INTERNSHIPS"
 INTRO = [
     ("AI engineer · machine learning · software developer", ""),
     ("AI student at Alamein International University", ""),
-    ("building real-time voice translation at ", "VOLINGO"),
+    ("building real-time voice translation with ", "VOLINGO"),
 ]
 VOLINGO = "https://volingo-live-voice-translation-production-0bc335ed.up.railway.app/"
 
@@ -118,6 +118,7 @@ DESCRIPTIONS = {
     "volingo-live-voice-translation": "Real-time voice translation for video calls in Egyptian Arabic",
     "nervee.shop": "Production e-commerce store for an Egyptian streetwear brand",
     "iti-text-to-sql-platform": "Text-to-SQL and document chat with validated, read-only SQL",
+    "image-enhancer": "Web app that enhances medical images",
     "refuel-reach": "Value Iteration, Q-learning and REINFORCE compared in a grid world",
     "medical-diagnosis-knowledge-base-system-": "Rule-based triage demo that explains every result",
     "detecting-misinformation-in-news-articles": "Fake-news detection from text, running in the browser",
@@ -180,7 +181,8 @@ def heading(name, num, y=40) -> str:
     return (spans(CL, y, [("~/", CYAN, True), (name, TEXT, True)], 19)
             + t(CR, y, f"// {num:02d}", 11, DIM, anchor="end", extra=' letter-spacing="1"')
             + f'<path d="M{CL} {y + 14.5}H{CR}" stroke="{EDGE}"/>'
-            + f'<path d="M{CL} {y + 14.5}h114" stroke="{CYAN}" stroke-width="2" filter="url(#glow)"/>')
+            + f'<path d="M{CL} {y + 14.5}h114" stroke="{CYAN}" stroke-width="7" stroke-opacity=".18"/>'
+            + f'<path d="M{CL} {y + 14.5}h114" stroke="{CYAN}" stroke-width="2"/>')
 
 
 def box(x, y, w, h, bracket=True) -> str:
@@ -267,7 +269,7 @@ def fmt(n) -> str:
 def stats(d) -> str:
     b = heading("stats", 2) + prompt(91, f"gh stats --user {LOGIN}")
     first = (("TOTAL STARS", fmt(d["stars"]), "across all repos") if d["stars"]
-             else ("PUBLIC REPOS", fmt(d["repos"]), f"{d['live']} with a live demo"))
+             else ("PUBLIC REPOS", fmt(d["repos"]), "original, no forks"))
     cards = [first,
              (f"CONTRIBUTIONS {d['year']}", fmt(d["year_total"]), f"{fmt(d['all_total'])} all time"),
              ("PULL REQUESTS", fmt(d["prs"]), f"{fmt(d['merged'])} merged"),
@@ -315,8 +317,8 @@ def city(d) -> str:
     pad = (first.weekday() + 1) % 7                 # GitHub weeks start on Sunday
     cells = {divmod(i + pad, 7): (n, day) for i, (day, n) in enumerate(days)}
     weeks = max(w for w, _ in cells) + 1
-    ux, uy = 11.9, 5.95
-    ox, oy = CL + 6, 214
+    ux, uy = 11.8, 5.9
+    ox, oy = CL + 15, 214
     top = max(n for _, n in days) or 1
     rnd = random.Random(42)
 
@@ -369,7 +371,7 @@ def city(d) -> str:
     b += right(287, [(fmt(total), CYAN, True), (" contributions · last 365 days", MUTED, False)])
     b += right(306, [("busiest day ", MUTED, False), (label, TEXT, True), (f" · {busy}", MUTED, False)])
     b += right(325, [(f"{active} active days", MUTED, False)])
-    slice_("contribution-city", 580, b)
+    slice_("contribution-city", 556, b)
     return (f"Contribution city: an isometric night skyline with one building per day of the last year. "
             f"{fmt(total)} contributions, busiest day {label} with {busy}, {active} active days.")
 
@@ -388,13 +390,13 @@ def projects() -> None:
         b += t(x + 18, 132, stack, 10.8, MUTED)
         slice_(f"projects/{slug}", 146, b, x0=x0, w=420)
         # button strip: two halves, each its own link
-        half = x0 + 210
+        half = x + w / 2
         frame = f'<path d="M{x + .5} -9V39.500H{x + w - .5}V-9" fill="{CARD}" stroke="{EDGE}"/>'
         frame += f'<path d="M{x + 1} .5H{x + w - 1}M{half} 0V39" stroke="{EDGE}"/>'
-        slice_(f"projects/{slug}-code", 50, frame + t((x + half) / 2, 24.5, "view code", 12, SOFT, anchor="middle"), x0=x0, w=210)
+        slice_(f"projects/{slug}-code", 50, frame + t((x + half) / 2, 24.5, "view code", 12, SOFT, anchor="middle"), x0=x0, w=half - x0)
         lab = (t((half + x + w) / 2, 24.5, live_label + " →", 12, CYAN, "b", "middle") if live
                else t((half + x + w) / 2, 24.5, live_label, 12, DIM, anchor="middle"))
-        slice_(f"projects/{slug}-live", 50, frame + lab, x0=half, w=210)
+        slice_(f"projects/{slug}-live", 50, frame + lab, x0=half, w=x0 + 420 - half)
 
 
 def stack() -> None:
@@ -548,8 +550,10 @@ def readme(stats_alt, city_alt, recents) -> str:
     for i in range(0, len(PROJECTS), 2):
         pair = PROJECTS[i:i + 2]
         out.append("".join(link(p[6] or p[5], img(f"projects/{p[0]}", f"{p[1]}. {' '.join(p[3]).replace('forward- ', 'forward-')} {p[4]}", "50%")) for p in pair))
-        out.append("".join(link(p[5], img(f"projects/{p[0]}-code", f"{p[1]} code", "25%"))
-                           + link(p[6], img(f"projects/{p[0]}-live", f"{p[1]}: {p[7]}", "25%")) for p in pair))
+        # The split sits at the middle of each card, not of each half of the panel.
+        out.append("".join(link(p[5], img(f"projects/{p[0]}-code", f"{p[1]} code", a))
+                           + link(p[6], img(f"projects/{p[0]}-live", f"{p[1]}: {p[7]}", b))
+                           for p, (a, b) in zip(pair, (("27.5%", "22.5%"), ("22.5%", "27.5%")))))
     out.append(img("stack", "Tech stack. " + ". ".join(f"{c}: {', '.join(i)}" for c, i in STACK)))
     out.append(img("experience", "Experience. " + ". ".join(f"{w}: {r}, {o}: {x}" for w, r, o, x in EXPERIENCE)))
     out.append(img("recent", "Recently updated repositories"))
